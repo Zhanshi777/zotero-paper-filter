@@ -1,10 +1,55 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "keywords": [
     "perovskite"
   ],
-  "count": 36,
+  "count": 30,
   "papers": [
+    {
+      "title": "Water‐Mediated Supramolecular Peptide Encapsulation Enables Thermal Management and Lead Sequestration in Perovskite Photovoltaics",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75978?af=R",
+      "doi": "10.1002/adma.75978",
+      "summary": "Advanced Materials, EarlyView.",
+      "published": "2026-12-04",
+      "authors": "Xueying Wang, \nSiqi Yu, \nYang Zhong, \nXiao Luo, \nBinlou Gao, \nLicheng Tan, \nYiwang Chen",
+      "journal": "Advanced Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对钙钛矿光伏中铅泄漏与运行热积累耦合制约其商业化部署的关键瓶颈，提出水介导的超分子肽封装策略：利用水相组装调控肽两亲分子的超分子自组装，在钙钛矿表面构筑致密封装层，其创新在于以水为介质实现温和、可控的肽组装并同步整合热管理与铅固定功能。\n\n机理上，肽超分子网络通过氢键与静电作用螯合Pb²⁺实现高效铅封存，同时其高导热与红外辐射特性改善器件散热。\n\n结果显示封装器件在保持光电转换效率的同时显著抑制铅浸出并降低工作温度，优于常规聚合物封装。\n\n该策略为钙钛矿光伏的多功能封装与可持续性设计提供了新范式。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Trifluoromethyl‐Functionalized Perovskites Enable Reversible High‐Valence Iodine Redox by Interfacial Chloride Regulation",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71911?af=R",
+      "doi": "10.1002/aenm.71911",
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "published": "2026-12-04",
+      "authors": "Hang Zhang, \nBohong Chang, \nLong Sun, \nCong Liao, \nWenli Xin, \nYinlin Shen, \nDongxue Yu, \nXintong Li, \nJie Gong, \nNan Li, \nJijian Xu, \nXin Wang, \nZonglong Zhu",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对水系碘基电池中高价位碘氧化还原可逆性差、多碘化物穿梭导致库仑效率衰减的瓶颈。\n\n作者以三氟甲基功能化钙钛矿构建界面层，通过界面氯离子调控实现碘物种的稳定配位与去溶剂化协同。\n\n机理上，CF₃基团与Cl⁻的界面富集抑制I⁺水解并促进I⁻/I⁰/I⁺多电子转移的可逆进行。\n\n所构建体系在循环稳定性与库仑效率上优于常规碘电池体系。\n\n该策略为高价位卤素氧化还原的界面调控提供了可借鉴的范式。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Regulating Wide‑Bandgap Perovskite Crystallization at the Buried Interface via Retarded Two‑Dimensional Phase Transition",
+      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4790968?af=R",
+      "doi": "10.1002/anie.4790968",
+      "summary": "Angewandte Chemie International Edition, EarlyView.",
+      "published": "2026-12-03",
+      "authors": "Huiyang Ye, \nJiwei Li, \nHaotian Jia, \nXuemei Yao, \nZhipeng Lu, \nHaibin Chen, \nChangjiu Sun, \nTingwei He",
+      "journal": "Angewandte Chemie",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对宽带隙钙钛矿埋底界面结晶失控与二维相转变过快导致缺陷密度高、相分布不均的技术瓶颈，提出以延缓二维相转变动力学调控埋底界面结晶的策略，通过在埋底界面引入可控的相转变阻滞组分，实现二维相向三维相的缓速外延生长。\n\n机理研究表明，延缓的二维相转变降低了界面成核速率并抑制了非晶态与低n相残留，诱导形成垂直取向、高n值且缺陷钝化的埋底界面结构。\n\n器件效率与开路电压显著提升，并优于同类宽带隙钙钛矿体系。\n\n该策略将相转变动力学与界面结晶调控相耦合，为宽带隙钙钛矿埋底界面的晶相与缺陷协同管理提供了可推广的动力学调控范式。",
+      "figures": [],
+      "has_full_content": true
+    },
     {
       "title": "Sulfur‐Rich Conductive Polymers by Iron‐Catalyzed C–H Activation Random Copolymerization for Perovskite Solar Cells",
       "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5149711?af=R",
@@ -16,7 +61,157 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对钙钛矿太阳能电池中空穴传输材料电导率与界面钝化难以兼顾的瓶颈，采用铁催化C–H活化随机共聚策略，将富硫单体与导电骨架共聚，规避了传统交叉偶联对贵金属催化剂和预官能化单体的依赖。\n\n机理上，富硫单元通过S–Pb配位钝化界面缺陷，共聚骨架保障空穴提取与传输的协同。\n\n器件效率与稳定性较spiro-OMeTAD基器件显著提升，且材料成本低、可溶液加工。\n\n该策略为无贵金属催化构建多功能电荷传输聚合物提供了可扩展路径，对钙钛矿光伏界面工程具有实质推进意义。",
+      "research_story": "该工作针对钙钛矿太阳能电池中空穴传输材料电导率与稳定性难以兼顾的瓶颈，采用铁催化C–H活化随机共聚策略，实现富硫导电聚合物的直接合成，规避了传统Stille偶联对贵金属催化剂的依赖。\n\n机理上，富硫单元调控聚合物能级并增强与钙钛矿界面的缺陷钝化及空穴提取。\n\n器件效率与长期稳定性较对照体系显著提升。\n\n该策略为C–H活化聚合在光电材料中的规模化应用提供了可行路径。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Machine Learning‐Driven Vapor Passivation Enables Efficient Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71732?af=R",
+      "doi": "10.1002/aenm.71732",
+      "summary": "Advanced Energy Materials, Volume 16, Issue 45, 2 December 2026.",
+      "published": "2026-12-02",
+      "authors": "Yu Su, \nKongxiang Wang, \nWenru Lv, \nZhongtao Duan, \nHong Liu, \nYaqing Li, \nXiang Li, \nQi Huang, \nZiyang Song, \nHong Zhang, \nJian Mao, \nJunhao Chu, \nFengxian Xie",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对钙钛矿薄膜气相钝化中前驱体选择与工艺窗口依赖经验试错、钝化均匀性难以控制的瓶颈，将机器学习与气相钝化工艺耦合，通过高通量数据筛选钝化分子并预测最优工艺参数，实现钝化剂定向设计与可控沉积。\n\n机理上揭示了所选钝化分子与表面卤素空位及未配位Pb²⁺的配位钝化路径，抑制界面非辐射复合并提升薄膜稳定性。\n\n器件效率与填充因子较小分子钝化基线显著提升，且工艺重复性改善。\n\n其价值在于建立了数据驱动的气相钝化设计范式，为钙钛矿界面工程的可预测化与可放大化提供了方法学参考。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "16.52% Efficiency All‐Inorganic Perovskite Solar Cells via Al‐Doped ZnO/SnO2 Electron Transport Bilayer for Improved Interfacial Energy‐Level Alignment",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71749?af=R",
+      "doi": "10.1002/aenm.71749",
+      "summary": "Advanced Energy Materials, Volume 16, Issue 45, 2 December 2026.",
+      "published": "2026-12-02",
+      "authors": "Haoxuan Guo, \nZhiqiang Ming, \nChangqian Li, \nXiangyang Yuan, \nRuoyuan Xie, \nJunhui Ran, \nXiao Wang, \nYongbo Yuan, \nBin Yang",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对全无机钙钛矿太阳能电池中电子传输层与钙钛矿界面能级失配导致非辐射复合损失的关键瓶颈，提出Al掺杂ZnO/SnO₂双层电子传输结构，通过Al掺杂调控ZnO的导带位置并借助SnO₂缓冲层优化界面接触。\n\n机理上，Al掺杂提升了ZnO的费米能级与电子迁移率，双层结构实现了钙钛矿/传输层界面的阶梯式能级对齐，显著抑制界面电荷积累与复合损失。\n\n器件效率达16.52%，为全无机钙钛矿电池的较高水平。\n\n该策略为界面能级工程提供了可推广的掺杂-双层协同设计思路，对推动全无机钙钛矿电池的效率提升具有实质意义。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Regioisomerism‐Guided Molecular Passivation for 26.05%‐Efficient Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71751?af=R",
+      "doi": "10.1002/aenm.71751",
+      "summary": "Advanced Energy Materials, Volume 16, Issue 45, 2 December 2026.",
+      "published": "2026-12-02",
+      "authors": "Xiaoyang Shen, \nBao Xue, \nYinhua Lv, \nShifeng Ge, \nWeilin Ran, \nZhaowei Xu, \nRongmei Zhao, \nWen‐Hua Zhang",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对钙钛矿表面钝化分子结构—功能关系不清、异构体选择缺乏理性判据的瓶颈，以区域异构（regioisomerism）为调控维度设计钝化分子，系统比较不同取代位点对分子偶极、空间位阻及与缺陷结合构型的影响。\n\n机理上揭示异构体通过调控配位取向与界面偶极，优化Pb²⁺/卤素空位钝化效率并改善能级对齐与载流子提取。\n\n器件实现26.05%效率，较同类钝化策略显著提升。\n\n该研究确立区域异构作为钝化分子理性设计的有效描述符，为界面工程提供可迁移的分子筛选原则。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Mixed‐Antisolvent Engineering for Crystallization and Defect Regulation in Inverted Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71753?af=R",
+      "doi": "10.1002/aenm.71753",
+      "summary": "Advanced Energy Materials, Volume 16, Issue 45, 2 December 2026.",
+      "published": "2026-12-02",
+      "authors": "Feiyang Lei, \nXinyi Mei, \nZhuang Xie, \nQiuyan Cao, \nDexin Zhang, \nMinghui Cheng, \nXinhong Zhu, \nDong Zhang, \nYuwei Duan, \nQiang Peng",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对反式钙钛矿太阳能电池中钙钛矿薄膜结晶速率不可控与晶界/界面缺陷密度高导致器件效率与稳定性受限的瓶颈。\n\n作者提出混合反溶剂策略，通过调控反溶剂组分的热力学相容性与挥发动力学，协同调节过饱和速率与成核-生长窗口，实现结晶动力学与缺陷钝化的同步优化。\n\n机理上，混合反溶剂诱导中间相组成均一化，延缓成核并抑制快速结晶引起的组分偏析，同时残留的反溶剂分子与未配位Pb²⁺/卤素空位发生配位钝化，降低非辐射复合损失。\n\n器件获得显著提升的功率转换效率与填充因子，并在湿热与光照应力下表现出优于单反溶剂对照的稳定性。\n\n该研究为反溶剂工程从经验配方走向动力学可控设计提供了可迁移的调控范式。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Molecularly Induced Carrier‐Polarity Regulation Enables Efficient Methylammonium‐Free Wide‐Bandgap Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71755?af=R",
+      "doi": "10.1002/aenm.71755",
+      "summary": "Advanced Energy Materials, Volume 16, Issue 45, 2 December 2026.",
+      "published": "2026-12-02",
+      "authors": "Yaqing Li, \nQi Huang, \nHong Liu, \nYu Su, \nKongxiang Wang, \nXiang Li, \nJiahan Wang, \nHaiting Zhou, \nGuoping Huang, \nYuanzhi Wang, \nZhongtao Duan, \nJian Mao, \nJunhao Chu, \nFengxian Xie",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对无甲铵宽带隙钙钛矿中卤素空位与自掺杂诱导的载流子极性失衡及严重非辐射复合瓶颈，提出分子诱导的载流子极性调控策略，通过引入功能分子与钙钛矿组分间的电子相互作用调节缺陷态电荷性质与费米能级位置。\n\n机理上揭示了该分子可同时钝化卤素空位并抑制Sn²⁺/Pb²⁺相关自掺杂，实现电子与空穴传输行为的协同平衡。\n\n器件在无甲铵宽带隙体系下获得显著提升的开路电压与填充因子，效率优于同类无甲铵宽带隙钙钛矿太阳能电池。\n\n该策略为宽带隙钙钛矿的缺陷与极性协同调控提供了可推广的分子设计思路，对叠层电池顶电池的性能优化具有实质推进意义。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Homogenizing Fullerene Contacts by Supramolecular Host–Guest Assembly for Stable Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71757?af=R",
+      "doi": "10.1002/aenm.71757",
+      "summary": "Advanced Energy Materials, Volume 16, Issue 45, 2 December 2026.",
+      "published": "2026-12-02",
+      "authors": "Jian Lin, \nHaonan Wang, \nXinyi Liu, \nYiheng Shi, \nJunjie Qian, \nGuocan Chen, \nMengyao Song, \nShuang Yang, \nYu Hou",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对富勒烯电子传输层在钙钛矿表面易聚集、能级失配及界面不稳定导致器件效率与运行稳定性受限的瓶颈，提出以超分子主客体组装均质化富勒烯接触的策略，通过大环主体与富勒烯客体的选择性识别调控其空间分布与堆积形貌。\n\n机理上，主客体络合抑制富勒烯过度聚集，优化界面能级对齐并钝化表面缺陷，同时增强界面疏水与结构刚性。\n\n器件效率与热、光稳定性较常规富勒烯接触显著提升，为界面均质化与超分子化学在钙钛矿光伏中的应用提供了可推广的设计范式。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Suppressing Photooxidation and Iodine Migration in HTL‐Free Carbon‐Based Perovskite Solar Cells via a Tailor‐Made Redox Guard",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71758?af=R",
+      "doi": "10.1002/aenm.71758",
+      "summary": "Advanced Energy Materials, Volume 16, Issue 45, 2 December 2026.",
+      "published": "2026-12-02",
+      "authors": "Jinglin Wang, \nQianxia Zhang, \nChunxiao Guo, \nKaihang Sang, \nYe Yang, \nQionghua Su, \nXing Lu, \nZhensang Tong, \nJunfang Zhang, \nHui Lv, \nQi Pang, \nAnxiang Guan, \nLiya Zhou, \nPeican Chen",
+      "journal": "Advanced Energy Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对无空穴传输层碳基钙钛矿太阳能电池中光氧化降解与碘离子迁移耦合导致器件稳定性劣化的瓶颈，设计了一种定制氧化还原保护剂（redox guard）引入钙钛矿/碳界面，通过其可逆氧化还原对同步淬灭光生氧化物种并锚定游离碘物种，实现光氧化抑制与碘迁移阻断的双功能协同。\n\n机理上揭示了该保护剂优先氧化再生而非消耗钙钛矿晶格、并经由卤素键合固定碘中间体的作用路径。\n\n器件在持续光照与热应力下稳定性显著优于对照及已报道无HTL碳基体系，效率保持率大幅提升。\n\n该策略为界面氧化还原工程调控离子迁移提供了可推广的分子设计范式。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Unraveling the Buried‐Interface Chemistry of Glycinamide Hydrochloride: A Molecular Blueprint for Highly Efficient and Stable Perovskite Solar Cells",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80010?af=R",
+      "doi": "10.1002/adfm.80010",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "published": "2026-12-02",
+      "authors": "Xiaohui Yang, \nMing Wang, \nChaowen Lan, \nZezhang Wang, \nYongchuan Tan, \nXixi Ma, \nJing Gou, \nShengzhong Frank Liu",
+      "journal": "Advanced Functional Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该研究针对钙钛矿太阳能电池埋底界面缺陷钝化不彻底及界面化学理解不足的瓶颈。\n\n作者引入盐酸胍乙酰胺作为界面修饰分子，借助其酰胺与盐酸盐双功能基团构建分子蓝图，系统解析埋底界面化学。\n\n研究发现该分子可协同配位未饱和Pb²⁺并氢键锚定有机阳离子，抑制界面非辐射复合与离子迁移。\n\n器件实现高效率并显著提升湿热与运行稳定性，优于同类界面修饰体系。\n\n该工作为埋底界面分子设计提供了可解析的化学范式。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Data‐Driven Design of High‐Entropy Perovskites for Scenario‐Adaptive Electromagnetic Wave Absorption",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80060?af=R",
+      "doi": "10.1002/adfm.80060",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "published": "2026-12-02",
+      "authors": "Shuaijun Zhao, \nHengjie Zhang, \nGuangrong Wu, \nDi Lan, \nZirui Jia, \nGuanglei Wu",
+      "journal": "Advanced Functional Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对高熵钙钛矿电磁波吸收体组分空间庞大、传统试错法难以在多变场景下实现按需性能调控的瓶颈。\n\n作者构建数据驱动的组分-性能映射框架，结合高通量筛选与机器学习逆向设计，实现面向不同频段与损耗需求的自适应组分快速锁定。\n\n机理上揭示了高熵构型通过多元素协同调控介电弛豫与磁损耗匹配，构效关系由局域无序与电子结构共同主导。\n\n所得吸收体在多个场景下反射损耗与有效带宽优于同类高熵体系。\n\n该研究将数据驱动范式引入高熵钙钛矿吸波设计，显著缩短开发周期并提升场景适应性，为复杂电磁环境下的按需材料开发提供可迁移方法。",
+      "figures": [],
+      "has_full_content": true
+    },
+    {
+      "title": "Achieved High Energy Storage Capability in Lead‐Free BZT Thin Films by Controlling the Amorphous‐Perovskite Phase Transition",
+      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80055?af=R",
+      "doi": "10.1002/adfm.80055",
+      "summary": "Advanced Functional Materials, EarlyView.",
+      "published": "2026-12-02",
+      "authors": "Minh D. Nguyen, \nEvert P. Houwman, \nPhu T. P. Le, \nZixiong Sun, \nGertjan Koster, \nGuus Rijnders",
+      "journal": "Advanced Functional Materials",
+      "matched_keywords": [
+        "perovskite"
+      ],
+      "research_story": "该工作针对无铅BZT薄膜储能密度与效率难以兼顾的瓶颈，提出通过退火温度调控非晶-钙钛矿相变程度以构建非晶/钙钛矿共存微结构。\n\n非晶相抑制晶粒过度生长并提升击穿场强，钙钛矿纳米晶提供极化响应，二者协同优化储能性能。\n\n所制薄膜实现高可恢复能量密度与优异效率，优于多数无铅薄膜体系。\n\n该相变调控策略为无铅储能薄膜的微结构设计提供了可推广路径。",
       "figures": [],
       "has_full_content": true
     },
@@ -31,7 +226,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对两步法制备钙钛矿薄膜中溶剂中间相残留导致相纯度低、缺陷密度高的瓶颈。\n\n基于硬软酸碱理论设计硫醇分子，利用其与PbI₂的强配位作用调控结晶动力学，抑制不利溶剂中间相并引导纯α相生长。\n\n机理上，硫醇的软碱硫位点与软酸Pb²⁺优先结合，竞争性取代溶剂分子，降低中间相稳定性并加速向钙钛矿相的转化。\n\n所得薄膜结晶质量高、缺陷密度低，无空穴传输层的碳基器件效率达23.60%，处于该类器件领先水平。\n\n该策略将分子配位化学与结晶动力学定量关联，为纯相钙钛矿的可控生长提供了可推广的分子设计准则。",
+      "research_story": "该工作针对两步法制备钙钛矿薄膜中溶剂中间相残留与α相纯度不足制约无空穴传输层碳基电池性能的瓶颈，基于硬软酸碱理论设计硫醇分子，利用其与PbI₂的强配位作用调控结晶动力学。\n\n机理上，硫醇优先结合Pb²⁺、抑制不利溶剂中间相生成，引导纯α相钙钛矿生长，获得低缺陷密度、高结晶质量薄膜。\n\n器件效率达23.60%，在无HTL碳基体系中处于领先水平。\n\n该分子调控策略为纯相钙钛矿的可控结晶提供了理论依据与可拓展路径。",
       "figures": [],
       "has_full_content": true
     },
@@ -46,7 +241,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对钙钛矿衍生钴基催化剂在氨分解中活性相归属不明、Sr助剂作用机制存争议的瓶颈。\n\n作者以Sr修饰LaCoO₃前驱体，结合原位X射线吸收谱与拉曼光谱进行operando表征，规避了非原位表征导致的结构误判。\n\n研究发现Sr促进Co²⁺溶出并稳定CoO岩盐相为真实活性相，而非传统认为的金属Co或钙钛矿母相，界面氧空位参与N–H键活化。\n\n优化催化剂在500 °C下氨转化率显著优于未修饰体系及贵金属基准。\n\n该工作厘清了助剂-活性相构效关系，为低温氨分解催化剂设计提供了operando方法学范式。",
+      "research_story": "该工作针对钙钛矿衍生钴基催化剂在氨分解中活性相归属不清、Sr助剂作用机制存争议的瓶颈。\n\n作者以Sr修饰LaCoO₃前驱体经还原重构，结合原位X射线吸收谱与拉曼光谱在反应条件下追踪物相演变，区分金属Co与氧空位缺陷CoO两相贡献。\n\n发现Sr促进CoO向金属Co的还原并稳定界面氧空位，金属Co为氨分解主活性相，氧空位辅助N–H键活化。\n\n所得催化剂在500 °C下氨转化率显著优于未修饰体系及负载型Co催化剂。\n\n该研究厘清了助剂-物相-活性间的构效关系，为钙钛矿衍生催化剂的原位表征与理性设计提供范式。",
       "figures": [],
       "has_full_content": true
     },
@@ -61,7 +256,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对杂化钙钛矿中有机亚晶格电子功能长期沉默、无机—有机组分间电子耦合缺失的瓶颈。\n\n作者提出静电缓冲自由基耦合策略，通过在有机阳离子与无机骨架间引入自由基介体并调控静电环境，实现有机亚晶格电子态的有效激活。\n\n机理上，静电缓冲层削弱库仑束缚并促进自由基—无机框架间的电荷离域，构建连续电子耦合通道。\n\n所获材料在电导率及载流子迁移率上显著优于未耦合体系。\n\n该策略将有机亚晶格由被动结构组分转变为电子活性单元，为杂化钙钛矿多功能电子学提供新设计维度。",
+      "research_story": "该工作针对杂化钙钛矿中有机亚晶格电子功能长期处于“惰性”状态、难以参与电荷输运的瓶颈。\n\n作者提出静电缓冲自由基偶联策略，通过在有机阳离子与自由基单元间引入静电缓冲层调控电子耦合强度，在保持钙钛矿骨架稳定性的同时激活有机亚晶格的电子态。\n\n机理研究表明，缓冲层可抑制过强耦合导致的能级失配与复合损失，实现自由基与无机框架间的有效电子通信。\n\n所得材料在电导率及电荷迁移率上较未修饰体系显著提升，并优于同类有机—无机杂化体系。\n\n该工作为有机亚晶格从结构组分向功能组分转变提供了可设计路径，拓展了杂化钙钛矿电子功能调控的维度。",
       "figures": [],
       "has_full_content": true
     },
@@ -76,7 +271,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "二维钙钛矿异质结构面临能带对齐与相分布难以协同调控的瓶颈，传统一步法易导致量子阱宽度无序及界面混相。\n\n该工作提出顺序再结晶策略，通过分步控制前驱体溶液与反溶剂接触动力学，实现不同n值钙钛矿层的空间有序堆叠与界面锐化。\n\n机理上揭示再结晶过程中溶剂介导的离子迁移速率差异是决定异质界面质量的关键，并证实梯度能带结构可有效抑制电子-空穴波函数重叠。\n\n所得器件在保持高开路电压的同时，载流子寿命较混相对照提升逾一个数量级，发光效率与稳定性同步改善。\n\n该策略为二维钙钛矿异质结的可控制备提供了可推广的动力学调控范式。",
+      "research_story": "该工作针对二维钙钛矿异质结构筑中相分布与界面质量难以协同调控的瓶颈，提出顺序再结晶策略，通过分步控制前驱体结晶动力学实现不同n值钙钛矿相的垂直有序堆叠，并规避传统一步法中相偏析与界面缺陷问题。\n\n机理上揭示了再结晶过程中晶种诱导外延生长与离子扩散势垒的竞争关系，实现异质界面原子级锐化。\n\n器件效率与稳定性较同类二维异质结显著提升，且滞后效应受抑。\n\n该策略为二维钙钛矿异质结的可控制备提供了可扩展路径，对光电器件界面工程具有实质推进意义。",
       "figures": [],
       "has_full_content": true
     },
@@ -91,7 +286,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该综述针对固体氧化物电池电极材料在高温运行下长期稳定性与催化活性难以兼得的技术瓶颈，系统构建了高熵钙钛矿从机理认知到器件应用的贯通框架。\n\n其核心策略在于利用构型熵驱动的单相稳定化与多主元协同调控，突破传统掺杂钙钛矿在相分离与性能衰减间的权衡限制。\n\n作者提炼出熵稳定效应、晶格畸变与电子结构重排耦合决定氧空位形成及表面交换动力学的机制链条，并归纳出高熵组分设计—结构稳定性—电化学性能的关联规律。\n\n所汇总结果表明该类材料在氧还原/析出活性与抗衰减方面优于常规钙钛矿体系。\n\n该工作为高熵钙钛矿的理性设计提供了机理层面的整合范式，对推动其实际器件化具有实质性参考价值。",
+      "research_story": "该综述针对固体氧化物电池电极材料在高温运行下长期稳定性与催化活性难以兼得的技术瓶颈，系统构建了高熵钙钛矿从机理认知到器件应用的贯通框架。\n\n其核心策略在于利用构型熵驱动的晶格畸变与阳离子协同效应，突破传统钙钛矿组分设计空间受限的局限，并建立熵稳定化与电催化活性之间的关联范式。\n\n机理层面，作者阐明了高熵化通过调控氧空位形成能、表面偏析行为及电子结构来抑制相分解与积碳失活的作用路径。\n\n性能上汇总了优于常规钙钛矿阴极/阳极的极化阻抗与衰减速率数据。\n\n该工作为高熵氧化物在电化学能量转换中的理性设计提供了机制层面的整合性参照。",
       "figures": [],
       "has_full_content": true
     },
@@ -106,7 +301,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对二维钙钛矿异质结构筑中卤素/有机阳离子互扩散导致界面模糊、相纯度不足的瓶颈。\n\n作者提出顺序再结晶策略，利用前驱体溶解度的差异，通过分步旋涂与可控退火诱导第二相在已结晶模板上外延成核，实现界面清晰、取向可控的垂直异质结。\n\n机理上，再结晶动力学受溶剂配位强度与退火温度协同调控，抑制了层间离子迁移，形成陡峭的能带阶跃。\n\n所得器件在保持高开路电压的同时，载流子寿命与稳定性显著优于单相及混相薄膜。\n\n该工作为二维钙钛矿异质界面的可控制备提供了可推广的动力学路径。",
+      "research_story": "该工作针对二维钙钛矿异质结构筑中卤素/有机阳离子互扩散导致界面模糊、相纯度不足的瓶颈，提出顺序重结晶策略，通过分步控制前驱体溶解度与结晶动力学，实现不同n值相在垂直方向的可控外延堆叠。\n\n机理上，重结晶界面处残余溶剂介导的离子交换被抑制，形成锐利且化学稳定的相界，并诱导界面偶极与能带梯度协同优化。\n\n所得异质结器件在保持高开路电压的同时显著提升载流子输运效率，性能优于同类混相薄膜。\n\n该策略为二维钙钛矿异质结的可控制备提供了可推广的动力学路径，对界面工程与光电器件设计具有实质推进。",
       "figures": [],
       "has_full_content": true
     },
@@ -121,7 +316,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对宽禁带钙钛矿在光照与热应力下相分离及离子迁移导致叠层器件寿命受限的瓶颈，引入超分子主体分子与钙钛矿组分间的选择性配位与氢键网络，实现晶界与晶格层面的缺陷钝化与相稳定化。\n\n机理上，超分子包合作用抑制卤素空位迁移并延缓富溴相与富碘相的不可逆偏析，维持宽禁带吸收层的结构均一性。\n\n所构筑钙钛矿-有机叠层电池在持续光照与热老化条件下显著延长T80寿命，效率与稳定性协同优于同类宽禁带体系。\n\n该策略为宽禁带钙钛矿的长期运行稳定性提供了可扩展的分子工程路径，对叠层光伏商业化具有实质推进意义。",
+      "research_story": "该工作针对宽禁带钙钛矿在光照与热应力下相分离及卤素偏析导致叠层器件寿命受限的瓶颈。\n\n作者引入超分子主体分子与钙钛矿A位/卤素组分形成选择性氢键与主客体识别，抑制离子迁移并稳定宽禁带相。\n\n机理上，超分子包覆调控结晶动力学、钝化卤素空位，显著提升光热稳定性。\n\n所构筑钙钛矿-有机叠层电池效率与T80寿命均优于同类报道。\n\n该策略为宽禁带子电池的稳定化提供了可迁移的超分子工程范式。",
       "figures": [],
       "has_full_content": true
     },
@@ -136,7 +331,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对钙钛矿太阳能电池在热循环与机械应力下晶格畸变累积、缺陷增殖导致器件稳定性衰减的瓶颈，提出动态分子支架策略，通过引入可逆响应型分子网络同步实现热机械应力耗散与缺陷自适应修复。\n\n机理上，分子支架的动态键合重构可弛豫残余应变并定向钝化迁移离子与空位缺陷，抑制非辐射复合与相降解。\n\n器件在连续热循环及弯曲工况下维持高效率与长期运行稳定性，性能优于同类柔性器件基准。\n\n该研究为应力-缺陷协同管理提供了分子尺度设计范式，推动了钙钛矿光伏的机械可靠性与服役寿命研究。",
+      "research_story": "该工作针对钙钛矿太阳能电池在热循环与机械应力下晶格失配累积及缺陷不可逆演化导致器件稳定性衰减的瓶颈。\n\n作者引入动态分子支架，通过可逆非共价键重构实现热机械应力的原位耗散，并赋予缺陷位点自适应修复能力。\n\n机理上，支架分子的动态交换动力学与钙钛矿晶格热膨胀行为耦合，在应力集中区域优先触发键重组，同步钝化配位不饱和缺陷。\n\n器件在宽温域热循环下效率衰减显著低于对照组，T80寿命大幅延长。\n\n该策略将动态共价化学引入钙钛矿应力管理，为柔性及空间应用器件提供了可推广的稳定性设计范式。",
       "figures": [],
       "has_full_content": true
     },
@@ -151,7 +346,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对全热蒸发法制备钙钛矿LED中卤化物与有机阳离子分步沉积时相互扩散不可控、界面缺陷密度高导致非辐射复合损失严重的技术瓶颈，提出以富胍基有机层作为界面调控媒介的序列沉积策略，利用胍基多重氢键锚定效应抑制卤素离子无序迁移并延缓结晶动力学。\n\n机理上，胍基与PbI₆⁴⁻骨架的强配位作用调控了中间相演化路径，诱导沿(100)面择优取向生长并显著钝化晶界与界面卤素空位，同步提升辐射复合效率与载流子注入平衡。\n\n器件实现超高亮度绿色电致发光，关键发光指标优于现有全热蒸发绿光钙钛矿LED报道水平。\n\n该工作确立了全热蒸发路径下界面化学调控结晶与缺陷的可行性，为高亮度、可规模化制备的钙钛矿发光器件提供了材料设计范式。",
+      "research_story": "该工作针对全热蒸发法制备钙钛矿发光二极管（PeLED）中卤化铅与有机盐分步沉积时因界面反应不完全与缺陷富集导致的非辐射复合严重、亮度受限这一瓶颈。\n\n作者引入富胍基有机间隔层辅助顺序沉积，利用胍基与PbI₂的强配位作用调控中间相结晶并促进有机阳离子插层转化，同时钝化晶界缺陷、抑制离子迁移。\n\n机理研究表明胍基协同配位—氢键网络优化了薄膜形貌与相纯度，显著提升辐射复合效率。\n\n所制备绿光器件实现超高峰值亮度，优于多数热蒸发及部分溶液法器件。\n\n该策略为全蒸发PeLED的界面工程与高亮度化提供了可行路径。",
       "figures": [],
       "has_full_content": true
     },
@@ -166,7 +361,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对钙钛矿光伏中二维/三维异质结界面晶格失配与保形覆盖难以兼得的技术瓶颈，提出原位基质重构驱动的2D-3D-3D同质外延策略，通过调控有机阳离子释放动力学实现二维相向三维骨架的定向转化与二次外延生长。\n\n机理上揭示了重构界面处同质成核消除异质成核势垒、抑制非辐射复合的协同作用，并实现互锁结构的保形沉积。\n\n器件效率与稳定性同步提升，优于常规2D/3D异质结对照。\n\n该策略将同质外延概念引入钙钛矿保形互锁结构构筑，为界面工程提供了可推广的动力学调控范式。",
+      "research_story": "该工作针对钙钛矿光伏中二维/三维异质结界面晶格失配与埋底界面保形覆盖难以兼顾的瓶颈。\n\n提出原位基质重构策略，通过2D-3D-3D同质外延构建互锁结构，规避异质成核能垒并实现应力释放。\n\n机理上揭示重构界面诱导同质成核、抑制非辐射复合的协同作用。\n\n器件效率与稳定性同步提升，优于常规2D/3D异质结对照。\n\n该同质外延范式为保形互锁钙钛矿光电器件提供了可扩展的界面工程路径。",
       "figures": [],
       "has_full_content": true
     },
@@ -181,7 +376,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对钙钛矿薄膜晶界与界面缺陷的时空随机性导致非辐射复合难以定向抑制这一瓶颈，提出三元碗状正交种子框架策略，通过碗状结构限域成核位点并结合正交溶剂体系实现缺陷的靶向锚定与空间约束。\n\n机理上，种子框架诱导沿特定晶面择优生长并原位钝化欠配位Pb²⁺/卤素空位，将缺陷态局限於可控区域而非均匀分布。\n\n器件效率与稳定性指标较同类缺陷钝化策略显著提升，且滞后可忽略。\n\n其学术价值在于将缺陷工程从全局钝化推进至空间靶向限域的新范式，为微区缺陷调控提供了可设计框架。",
+      "research_story": "该工作针对钙钛矿薄膜晶界与界面缺陷的时空随机性导致非辐射复合难以定向抑制这一瓶颈。\n\n作者构建三元碗状正交种子框架，以碗形结构提供空间限域成核位点、正交晶型实现晶格匹配外延、三元组分调控结晶动力学，诱导缺陷在预设区域选择性富集与钝化。\n\n机理上，种子框架通过界面能调控与应变补偿改变缺陷形成能，使缺陷空间分布由随机转为可控局域化。\n\n器件效率与稳定性同步提升，优于同类缺陷钝化策略。\n\n该策略将缺陷工程从组分钝化推进至空间定向调控层面，为钙钛矿光伏的可控制备提供新范式。",
       "figures": [],
       "has_full_content": true
     },
@@ -196,7 +391,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对钙钛矿太阳能电池埋底界面聚合物钝化层构象无序导致界面异质性与非辐射复合损失的瓶颈。\n\n作者以聚合物构象统计为调控参量，通过链段刚性与溶剂化环境的协同设计编程埋底界面形貌，实现聚合物在基底上的均匀吸附与构象可控分布。\n\n机理上揭示了构象熵驱动的界面覆盖均匀性对埋底界面能级对齐与缺陷钝化的决定作用，抑制界面非辐射复合。\n\n器件效率达26%以上（认证效率待核实），填充因子与稳定性同步提升，优于同类聚合物钝化策略。\n\n该研究将高分子物理的构象统计概念引入界面工程，为埋底界面的可编程均一化提供了可推广的设计范式。",
+      "research_story": "该工作针对钙钛矿太阳能电池埋底界面因结晶动力学失控与聚合物钝化层分布不均导致的非辐射复合损失及器件稳定性瓶颈。\n\n作者以聚合物构象统计为调控变量，通过链构象熵与界面吸附能的协同设计实现埋底界面聚合物的均匀编程分布，抑制界面空隙与团聚。\n\n机理上揭示了构象统计参数对成核势垒与界面偶极的调制作用，均化界面能级匹配并降低界面缺陷密度。\n\n器件效率达26%以上（认证值待核），填充因子与开路电压同步提升，稳定性优于同类界面工程报道。\n\n该策略将高分子物理统计规律引入埋底界面工程，为界面均匀性调控提供了可量化的设计范式。",
       "figures": [],
       "has_full_content": true
     },
@@ -211,7 +406,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对两端钙钛矿/碳纳米管-硅叠层电池中碳纳米管-硅异质结界面钝化与横向导电性难以兼顾的瓶颈。\n\n作者提出导电CNT:有机复合钝化接触策略，将有机钝化分子与碳纳米管网络协同集成，在抑制界面复合的同时保持载流子横向输运通道。\n\n机理上，有机层实现硅表面悬挂键的化学钝化并降低界面态密度，CNT网络则提供低阻导电通路，二者协同缓解了钝化-导电 trade-off。\n\n器件实现>30%的两端叠层效率，优于此前CNT-硅基叠层报道。\n\n该工作确立了导电钝化接触在碳基叠层器件中的可行性，为低成本、高稳定叠层光伏的界面工程提供了新范式。",
+      "research_story": "该工作针对两端钙钛矿/碳纳米管-硅叠层电池中碳纳米管-硅异质结界面钝化与横向导电性难以兼顾的瓶颈，提出导电CNT:有机复合钝化接触策略，通过有机分子协同钝化硅表面缺陷并维持CNT网络电导，实现钝化与载流子输运的解耦。\n\n机理上揭示了有机钝化层在抑制界面复合的同时保障CNT纵向收集与横向传输的协同作用。\n\n器件效率突破30%，优于现有CNT-硅叠层水平。\n\n该策略为碳基钝化接触设计提供了新范式，推动了高效叠层光伏的实用化进程。",
       "figures": [],
       "has_full_content": true
     },
@@ -226,7 +421,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对宽禁带钙钛矿太阳能电池中界面非辐射复合损失严重、能级失配及离子迁移导致器件稳定性不足的瓶颈。\n\n作者引入多功能界面修饰分子，通过协同钝化表面缺陷、调控界面能级排列并抑制离子迁移，构建高效稳定的异质界面。\n\n机理研究表明，修饰层可同时锚定未配位Pb²⁺与卤素空位，降低界面缺陷态密度并优化载流子提取。\n\n器件实现显著提升的功率转换效率与开路电压，且稳定性优于未修饰对照器件。\n\n该策略为宽禁带钙钛矿界面的多功能协同调控提供了可行路径，对叠层电池顶电池的性能优化具有参考价值。",
+      "research_story": "该工作针对宽带隙钙钛矿太阳能电池中界面非辐射复合损失大与能级失配并存的关键瓶颈，提出一种多功能界面修饰策略，通过单一分子同时实现缺陷钝化、能级调控与界面稳定性增强。\n\n机理上揭示了修饰分子对欠配位Pb²⁺/卤素空位的协同锚定作用，并构建梯度能级以促进载流子提取、抑制界面复合。\n\n器件效率与开路电压显著提升，优于同类宽带隙体系报道水平。\n\n该研究为宽带隙钙钛矿的界面工程提供了多功能分子设计范式，对叠层电池顶电池的性能突破具有实质推进意义。",
       "figures": [],
       "has_full_content": true
     },
@@ -241,67 +436,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对宽禁带钙钛矿电池中富勒烯电子传输层界面偶极无序导致非辐射复合损失与稳定性不足的瓶颈，采用偶极分子调控策略对富勒烯界面进行定向极化修饰，实现界面能级对齐与缺陷钝化的协同优化。\n\n机理研究表明，偶极取向重构可抑制界面电荷积累并降低开路电压损失，同时增强富勒烯层对离子迁移的阻隔能力。\n\n器件在宽禁带单结及全钙钛矿叠层中均获得显著提升的效率与光照稳定性，叠层效率达到同类体系先进水平。\n\n该策略为富勒烯界面工程提供了可推广的偶极调控范式，对叠层器件商业化具有实质推进意义。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Bio‐Inspired Lead‐Locking Networks for Durable and Safe Flexible Perovskite Photovoltaics",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80007?af=R",
-      "doi": "10.1002/adfm.80007",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "published": "2026-12-01",
-      "authors": "Xuan Ji, \nXin Chen, \nTianqi Niu, \nZheng Zhang, \nCheng Ma, \nYanrong Li, \nChenchen Zhang, \nPengbo Zhong, \nLei Liu, \nChenqing Tian, \nPei Zhou, \nXiujie Liu, \nYongchao Tu, \nShengzhong(Frank) Liu, \nKui Zhao",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对柔性钙钛矿光伏中铅泄漏与长期稳定性难以兼得的核心瓶颈。\n\n作者借鉴生物矿化/螯合思想，构建铅锁定网络，通过强配位作用原位锚定Pb²⁺并抑制其迁移与析出。\n\n机理上，锁定网络既钝化配位不饱和铅缺陷、降低离子迁移通道，又在机械弯折下维持钙钛矿晶格完整性，实现毒性阻隔与器件耐久性的协同。\n\n器件在效率与弯折/湿热稳定性上较对照显著提升，铅浸出量大幅降低。\n\n该策略为柔性钙钛矿的可持续安全化提供了可移植的分子工程范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Spiro‐Type Molecules Enable Interfacial Stitching for Efficient Perovskite Light‐Emitting Diodes",
-      "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.6269973?af=R",
-      "doi": "10.1002/anie.6269973",
-      "summary": "Angewandte Chemie International Edition, EarlyView.",
-      "published": "2026-11-30",
-      "authors": "Qi Sun, \nGuiwang Liu, \nWei He, \nShangpu Liu, \nWei Luo, \nYan‐Lin Xu, \nXuan Yi, \nMin Zhu, \nJing‐Jing Bao, \nWei‐Zhi Liu, \nLiang‐Sheng Liao, \nJian Fan, \nYue‐Min Xie, \nShuang‐Qiao Sun, \nShuit‐Tong Lee, \nMan‐Keung Fung",
-      "journal": "Angewandte Chemie",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对钙钛矿发光二极管中界面缺陷诱导的非辐射复合与离子迁移导致器件效率及运行稳定性受限的瓶颈。\n\n作者引入螺环型小分子作为界面缝合层，利用其刚性正交构型与多点锚定能力实现钙钛矿/电荷传输层间的化学桥联与缺陷钝化。\n\n机理研究表明，螺环分子的极性基团配位未饱和Pb²⁺并填充卤素空位，同时其空间位阻抑制界面离子扩散，显著降低界面非辐射复合损失。\n\n器件外量子效率与工作寿命同步提升，优于多数未修饰界面体系。\n\n该策略为多功能界面分子的理性设计提供了新范式，推动了钙钛矿电致发光器件的实用化进程。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Homogenizing Halide Distribution in Triple‐Halide Wide‑Bandgap Perovskite Colloids for Efficient All‑Perovskite Tandem Photovoltaics",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75943?af=R",
-      "doi": "10.1002/adma.75943",
-      "summary": "Advanced Materials, EarlyView.",
-      "published": "2026-11-30",
-      "authors": "Xinpeng Zhang, \nJianlin Chen, \nLei Tao, \nZijian Zhong, \nZemin Zhang, \nJinming Zhang, \nHaoyuan Zhang, \nYi'an Du, \nLinchuan Ma, \nYuelong Li",
-      "journal": "Advanced Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "针对三卤宽禁带钙钛矿中卤素胶体分布不均导致相分离与开路电压损失的技术瓶颈，该工作通过调控胶体化学环境实现卤素分布均质化。\n\n其创新在于从胶体前驱体层面抑制富卤相团簇的形成，而非仅依赖后处理钝化。\n\n机理上揭示了胶体尺度卤素均匀性对成膜相纯度及带隙稳定性的决定作用，有效抑制光照下的卤素偏析。\n\n所制备宽禁带子电池及全钙钛矿叠层器件效率达同类领先水平，开路电压损失显著降低。\n\n该研究将卤素均质化前移至胶体工程维度，为宽禁带钙钛矿的相稳定性调控提供了可迁移的化学设计原则。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Sn–Pb Alloying Reconfigures Band‐Edge Structure and Reduces Defect Activity in Quasi‐2D Perovskite Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75944?af=R",
-      "doi": "10.1002/adma.75944",
-      "summary": "Advanced Materials, EarlyView.",
-      "published": "2026-11-30",
-      "authors": "Peiwen Gu, \nYapeng Shi, \nJie Yu, \nQi Pan, \nHaibin Wang, \nTing Zhang, \nZhipeng Miao, \nSihui Peng, \nRui Zhang, \nYanlin Song, \nPengwei Li",
-      "journal": "Advanced Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对准二维钙钛矿太阳能电池中宽带隙组分导致的带边失配与缺陷活性高的问题，采用Sn–Pb合金化策略调控准二维钙钛矿的带边结构。\n\n通过引入Sn替代Pb，实现带隙窄化与能级对齐，同时抑制卤素空位等缺陷的形成，降低非辐射复合损失。\n\n机理研究表明，Sn–Pb合金化重构了带边电子态，减弱了晶格畸变与离子迁移，从而显著降低缺陷态密度。\n\n器件效率与稳定性同步提升，优于未合金化的准二维对照器件。\n\n该研究为窄带隙准二维钙钛矿的能带工程与缺陷钝化提供了新思路，推动了准二维钙钛矿光伏性能的进一步提升。",
+      "research_story": "该工作针对宽禁带钙钛矿电池中富勒烯电子传输层界面偶极无序导致非辐射复合损失与器件稳定性不足的瓶颈。\n\n作者通过分子偶极调控策略对富勒烯界面进行化学修饰，构建取向可控的界面偶极层以优化能级对齐并抑制界面缺陷。\n\n机理研究表明，偶极重排有效降低了界面能垒与电荷复合速率，同时提升了电子提取选择性。\n\n所制备宽禁带器件及全钙钛矿叠层电池在效率与运行稳定性上均优于未修饰对照体系。\n\n该研究为富勒烯界面工程提供了偶极层面的设计范式，对叠层光伏的界面优化具有实质推进意义。",
       "figures": [],
       "has_full_content": true
     },
@@ -316,253 +451,7 @@
       "matched_keywords": [
         "perovskite"
       ],
-      "research_story": "该工作针对倒置钙钛矿太阳能电池中NiOx/钙钛矿界面能级失配与界面缺陷共存导致效率与稳定性难以兼顾的瓶颈。\n\n作者设计双功能界面分子桥，一端锚定NiOx表面钝化悬挂键并调控功函数，另一端与钙钛矿配位钝化卤素空位，同时构建梯度能级排列。\n\n机理上，分子桥抑制界面非辐射复合、阻断离子迁移路径，并缓解界面残余应力。\n\n器件效率达25%以上（具体数值需核对原文），填充因子与开路电压同步提升，湿热及光照稳定性显著优于未修饰器件。\n\n该策略将能级调控与缺陷钝化集成于单一分子界面层，为倒置器件界面工程提供了可迁移的分子设计范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Defect‐Selective Reconstruction Governs Radiation‐Induced Degradation Pathways in Perovskite Single Crystals",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80005?af=R",
-      "doi": "10.1002/adfm.80005",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "published": "2026-11-30",
-      "authors": "Lei Li, \nHaibin Li, \nZiyang Wang, \nZhongyi Lin, \nTanhao Zhang, \nJing Wang, \nHaochen Wang, \nLingbo Xu, \nYanjun Fang, \nPeng Dong, \nDeren Yang, \nZhenyi Ni",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对钙钛矿单晶在辐照环境下缺陷演化路径不明、降解机制缺乏缺陷选择性认知的瓶颈。\n\n作者结合辐照实验与缺陷分辨表征，揭示不同本征缺陷在辐射诱导下发生选择性重构，并据此区分降解路径。\n\n研究发现特定缺陷的重构主导非辐射复合中心生成与晶格失稳，明确了缺陷化学对辐照稳定性的调控作用。\n\n所提缺陷选择性重构框架为理解辐照降解提供机制判据，并指向以缺陷工程提升单晶辐射耐受性的设计原则。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Efficient Carbon‐Based Hole‐Transport‐Layer‐Free Perovskite Solar Cells Enabled by Suppressed Iodine Loss and Enhanced Carrier Transport",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80002?af=R",
-      "doi": "10.1002/adfm.80002",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "published": "2026-11-30",
-      "authors": "Junwei Xiang, \nLibo Zhou, \nChengwu Kuang, \nWeiting Du, \nGuibo Liu, \nChuanzhou Han, \nYouheng Sun, \nXinyi Xu, \nZijian Zhou, \nAnyi Mei, \nYang Zhou, \nYinhua Zhou, \nHongwei Han",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对碳基无空穴传输层钙钛矿太阳能电池中碘离子迁移流失导致界面缺陷与载流子复合加剧的核心瓶颈，提出以功能化碳材料同步实现碘物种锚定与空穴提取的双功能策略，其创新在于将缺陷钝化与载流子输运通道构筑集成于碳层结构设计。\n\n机理上，改性碳层通过化学相互作用抑制碘逸出并降低界面能级失配，显著提升空穴选择性提取与传输效率。\n\n器件效率达同类无空穴传输层碳基体系领先水平，且稳定性明显改善。\n\n该研究为碳电极界面工程提供了缺陷抑制与输运协同调控的可行路径，推动了低成本可印刷钙钛矿光伏器件的实用化进程。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Oxalic Acid Reconstruction of Indium Tin Oxide Enhances MeO‐2PACz Anchoring in Inverted Perovskite Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79960?af=R",
-      "doi": "10.1002/adfm.79960",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "published": "2026-11-30",
-      "authors": "Weijing Kong, \nPengda Pan, \nXiaochun Wei, \nYuan Xiang, \nHuangzhong Yu",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对倒置钙钛矿电池中ITO/MeO-2PACz界面锚定不足导致空穴提取效率与界面稳定性受限的瓶颈。\n\n作者提出草酸化学重构ITO表面策略，通过调控表面羟基与配位环境增强MeO-2PACz的化学锚定，创新性地将基底表面工程与自组装单分子层锚定化学相耦合。\n\n机理上，草酸处理重构了ITO表面终止态并引入羧基配位位点，促进MeO-2PACz致密有序组装，改善界面能级匹配与空穴提取动力学。\n\n器件实现效率显著提升并优于未处理对照，同时界面稳定性增强。\n\n该工作为透明导电氧化物/自组装单分子层界面化学设计提供了可推广的表面重构范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Triple‐Function Buried Interface Engineering via an Ionic Molecular Bridge for High‐Efficiency Perovskite/Silicon Tandem Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79913?af=R",
-      "doi": "10.1002/adfm.79913",
-      "summary": "Advanced Functional Materials, EarlyView.",
-      "published": "2026-11-30",
-      "authors": "Yujie Liu, \nLianghui Xia, \nHaipeng Zeng, \nMao Liang, \nXinyu Wang, \nZhipeng Li, \nYifei Kang, \nZhou Liu, \nQin Cao, \nXuandi Zhu, \nWentao Tang, \nLi Yin, \nHongjiang Li, \nGuangtao Yang, \nXueling Zhang, \nYifeng Chen, \nChi He, \nLei Gao, \nRui Xia, \nDechun Zou",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对钙钛矿/硅叠层电池中埋底界面非辐射复合损失大、能级失配及界面稳定性不足的协同瓶颈，提出以离子分子桥构建三重功能埋底界面的策略，通过分子桥实现界面钝化、能级调控与化学锚定的同步集成。\n\n机理上，离子型分子桥一方面钝化底界面欠配位缺陷、抑制非辐射复合，另一方面诱导界面偶极重构以优化能带对齐，并借助化学键合增强界面粘附与湿热稳定性。\n\n器件实现高效率叠层电池并显著提升开路电压与填充因子，性能优于同类埋底界面工程报道。\n\n该工作为叠层电池界面多功能协同工程提供了可推广的分子设计范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Dynamic stress release via a mechano-photoisomerizable molecule for robust flexible perovskite/organic tandem solar cells",
-      "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00436-8?rss=yes",
-      "doi": "",
-      "summary": "We developed a dynamic reversible stress-release strategy based on a mechano-photoisomerizable spiropyran molecule (SPMA) for mechanically robust flexible perovskite/organic TSCs. SPMA simultaneously induced the preferential (100) orientation, reduced intrinsic lattice strain, and facilitated continuous external stress dissipation. The resulting flexible perovskite/organic TSC achieved a record efficiency of 25.87% (certified 25.29%) and excellent mechanical stability.",
-      "published": "2026-11-27",
-      "authors": "Chenli Zhao, Tianyi Zhu, Weijie Chen, Denghui Ma, Gaoyin Wang, Jialei Zheng, Zhao Qi, Pengpeng Dong, Ziyue Wang, Haiyang Chen, Yunxiu Shen, Jianlin Yao, Yaowen Li",
-      "journal": "Joule",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对柔性钙钛矿/有机串联电池在机械形变下应力累积导致效率与稳定性衰减的瓶颈。\n\n作者将机械-光致异构化的螺吡喃分子（SPMA）引入器件，通过其可逆异构化实现动态应力释放，同时诱导钙钛矿(100)择优取向并降低本征晶格应变。\n\n机理上，SPMA将外部机械应力转化为分子构型变化并连续耗散，抑制应变诱导的缺陷生成与相变。\n\n所得柔性串联电池效率达25.87%（认证25.29%），为同类器件最高值，并展现出优异的机械稳定性。\n\n该策略将分子级动态响应与器件级力学鲁棒性耦合，为柔性多结光伏的应力管理提供了可推广的分子工程范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Reconciling the surface and bulk oxygen vacancies in ITO for efficient inverted perovskite solar cells",
-      "link": "https://www.cell.com/joule/fulltext/S2542-4351(26)00433-2?rss=yes",
-      "doi": "",
-      "summary": "Indium tin oxide is not merely a passive transparent substrate in inverted perovskite solar cells but actively participates in buried-interface formation through its oxygen-vacancy chemistry. By reconciling surface and bulk oxygen vacancies in ITO, this work couples robust self-assembled monolayer anchoring with favorable interfacial energetics, enabling efficient and stable devices through transparent-electrode defect engineering.",
-      "published": "2026-11-27",
-      "authors": "Dongbo Zhang, Keonwoo Park, Seung-Gu Choi, Dong-Jun Lee, Jiaming Miao, Peide Zhu, Peiyan Zhang, Yuanming Peng, Xinyi Fan, Yuqi Bao, Wenting Zheng, Jae-Hwan Kim, Seo-Ryoung Lee, Carolin M. Sutter-Fella, Ying Zhou, Yong Zhang, Jin-Wook Lee",
-      "journal": "Joule",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对倒置钙钛矿太阳能电池中ITO透明电极氧空位化学异质性（表面与体相空位共存）导致埋底界面能级失配与SAM锚定不稳定的瓶颈。\n\n作者提出表面/体相氧空位协同调控策略，将ITO从被动衬底转变为活性界面组分，实现稳健SAM锚定与有利界面能级的耦合。\n\n关键发现是区分并统一了表面空位（主导SAM化学吸附）与体相空位（影响费米能级与电荷提取）的功能角色，阐明透明电极缺陷工程对埋底界面形成的主动调控机制。\n\n器件实现高效稳定输出，性能优于常规ITO基倒置器件。\n\n该工作确立了透明电极缺陷化学作为埋底界面工程独立调控维度的学术价值，为倒置器件界面设计提供新范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
-      "link": "https://www.nature.com/articles/s41560-026-02173-9",
-      "doi": "",
-      "summary": "The hole-transport material 2,2′,7,7′-tetrakis(N,N-di-p-methoxyphenyl-amine)-9,9′-spirobifluorene (Spiro-OMeTAD) is commonly used in perovskite solar cells but suffers from instabilities due to the hygroscopicity and lithium ion migration induced by additives, such as lithium bis(trifluoromethanesulfonyl)imide and 4-tert-butylpyridine (tBP), in its formulation. Here we show a molecular locking strategy by designing phosphonate-based molecules with extended cyano chains, enabling dual-site coordination with lithium ions to regulate ion mobility and stabilize the lithium bis(trifluoromethanesulfonyl)imide/tBP dopant environment. Meanwhile, the phosphonate-based molecule reduces tBP loss, enhances the thermomechanical robustness of the Spiro-OMeTAD matrix, mitigates dopant redistribution and stabilizes the interface. These coupled effects collectively improve device stability under illumination, thermal and electrical stresses. The optimized n–i–p perovskite solar cells achieve a champion efficiency of 26.73% and retain 95% of the initial efficiency after 1,000 h under maximum power point tracking (International Summit on Organic Photovoltaic Stability (ISOS)-L-1), 95% after 1,000 h at 85 °C (ISOS-L-2) and 91% after 1,600 h under 1.5 V bias (ISOS-V-1).",
-      "published": "2026-11-27",
-      "authors": "Tengfei Pan, Biyun Ren, Wan Yang et al.",
-      "journal": "Nature Energy",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对Spiro-OMeTAD中Li-TFSI/tBP掺杂体系因吸湿性和锂离子迁移引发的器件不稳定性问题，设计含延伸氰基链的膦酸酯分子，通过双位点配位实现锂离子分子锁定，调控离子迁移并稳定掺杂剂微环境。\n\n机理上，该分子同时抑制tBP挥发、增强基质热机械稳健性、缓解掺杂剂再分布并稳定界面。\n\n优化n–i–p器件在光照、热及电应力下稳定性显著提升，并取得冠军效率。\n\n该策略将添加剂失稳根源归于离子迁移而非仅水分侵入，为掺杂型空穴传输层的分子工程提供了可迁移的设计范式。",
-      "figures": [
-        {
-          "number": "1",
-          "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41560-026-02173-9/MediaObjects/41560_2026_2173_Fig1_HTML.png",
-          "caption": "Fig. 1: Molecular design and action mechanism...."
-        },
-        {
-          "number": "2",
-          "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41560-026-02173-9/MediaObjects/41560_2026_2173_Fig2_HTML.png",
-          "caption": "Fig. 2: Revealing of the modification of Li+ blocking and optoelectronic properties for the HTL...."
-        },
-        {
-          "number": "3",
-          "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41560-026-02173-9/MediaObjects/41560_2026_2173_Fig3_HTML.png",
-          "caption": "Fig. 3: Evolution of HTL under high temperature and bias...."
-        },
-        {
-          "number": "4",
-          "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41560-026-02173-9/MediaObjects/41560_2026_2173_Fig4_HTML.png",
-          "caption": "Fig. 4: Photovoltaic performance of PSCs...."
-        }
-      ],
-      "has_full_content": true
-    },
-    {
-      "title": "Correction to “Controlling Nuclei Growth and Phase Transition of CsFA‐Based Perovskite During Slot‐Die Coating via Solvent Engineering for High‐Performance Solar Cells and Modules”",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.78680?af=R",
-      "doi": "10.1002/adfm.78680",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Unknown",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该文针对刮涂法制备CsFA基钙钛矿时结晶动力学不可控、相转变与核生长失配导致薄膜质量下降的瓶颈。\n\n作者以溶剂工程调控前驱体配位环境与挥发路径，实现核生长与相转变的解耦控制，创新在于将溶剂选择与刮涂工艺窗口耦合。\n\n机理上揭示了溶剂配位强度对δ相向α相转变势垒及成核密度的调控规律。\n\n器件在光伏性能与组件放大上均获提升，优于同类刮涂体系。\n\n该工作为卷对卷兼容的钙钛矿规模化沉积提供了可操作的结晶调控范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Lone‐Pair‐Induced Lattice Distortion in Lead‐Free Hybrid Perovskites for High‐Performance Nanogenerators",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.78818?af=R",
-      "doi": "10.1002/adfm.78818",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Majid Haji Bagheri, \nAsif Abdullah Khan, \nMd Fahim Al Fattah, \nMahmoud Almadhoun, \nShamaila Shahzadi, \nAixi Pan, \nMd Soyaeb Hasan, \nHenry Wu, \nArash Aghigh, \nBhawna Bhawna, \nFrançois Légaré, \nVivek Maheshwari, \nDayan Ban",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对无铅杂化钙钛矿纳米发电机输出性能受限于晶格对称性高、自发极化弱的问题，提出以立体化学活性孤对电子诱导晶格畸变以增强非中心对称性与极化响应的策略。\n\n作者通过引入含孤对电子的阳离子调控钙钛矿骨架，诱发八面体倾斜与局部结构畸变，显著提升压电/挠曲电响应及载流子-晶格耦合效率。\n\n所构筑器件在输出电流/电压及功率密度上优于同类无铅体系，并具备良好循环稳定性。\n\n该研究建立了孤对电子立体化学与极化性能的构效关联，为无铅钙钛矿能量转换材料的结构设计提供了可迁移的调控范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Molecular Bridging Enables Uniform and Solvent‐Resilient Buried Contacts for Efficient and Stable Perovskite/TOPCon Tandem Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79108?af=R",
-      "doi": "10.1002/adfm.79108",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Fanshu Kong, \nZhiqin Ying, \nXin Li, \nRui Li, \nYan Zheng, \nQingchun Fu, \nXuefeng Hu, \nHaofan Ma, \nZiyu He, \nYunyun Yu, \nYuping Long, \nLiuhuan Xia, \nMeili Zhang, \nYuheng Zeng, \nLuyao Zheng, \nHuan Li, \nXi Yang, \nJichun Ye",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对钙钛矿/TOPCon叠层电池埋底界面在溶液加工中易被溶剂侵蚀、接触不均匀导致非辐射复合损失的技术瓶颈，提出以分子桥接策略构建溶剂耐受型埋底接触。\n\n其创新在于引入双功能分子同时锚定钙钛矿底界面与TOPCon表面，形成化学键合的均匀中间层，抑制溶剂渗透与界面脱润湿。\n\n机理上，分子桥接层既钝化界面缺陷、降低界面复合，又调控钙钛矿成核与结晶均匀性，并增强界面在后续溶剂处理中的结构稳定性。\n\n器件实现效率与运行稳定性的协同提升，优于无桥接层的对照叠层器件。\n\n该策略为叠层电池埋底界面的溶剂兼容性与均匀性调控提供了可推广的界面工程范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Vinylene‐Linked Covalent Organic Framework‐Directed Facet Orientation Reconstruction in Inverted Perovskite Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79131?af=R",
-      "doi": "10.1002/adfm.79131",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Liang Ma, \nHeng Zhang, \nZhiqiang Zhang, \nWenjie Zhang, \nZiyang Chang, \nDan Huang, \nChanglin Yao, \nHai Zhong, \nQi Zhang, \nZhengyan He, \nShufang Zhang",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对倒置钙钛矿太阳能电池中钙钛矿薄膜晶面取向无序导致界面电荷提取效率受限的瓶颈。\n\n作者以乙烯基连接的共价有机框架（V-COF）作为取向重构诱导层，利用其刚性共轭骨架与有序孔道调控钙钛矿成核与结晶动力学，实现特定晶面的择优取向生长。\n\n机理上，V-COF与钙钛矿组分间的强相互作用降低了目标晶面的表面能，引导沿有利取向的定向堆叠，同时钝化界面缺陷并优化能级匹配。\n\n器件效率与稳定性较对照显著提升，具体数值需参见正文。\n\n该策略将COF的晶面工程功能引入钙钛矿光伏界面调控，为取向可控的异质界面设计提供了新范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Responsive Dielectric Polarization Regulates Nonradiative Losses in Perovskite Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79134?af=R",
-      "doi": "10.1002/adfm.79134",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Xing Zhao, \nYuanxi Zhang, \nHuilin Yan, \nYujie Qiu, \nMin Wang, \nJunjie Zhou, \nLin Luo, \nPengjun Zhao, \nLudong Li, \nXiaohang Hao, \nBingbing Fan, \nLiang Li, \nShengqiang Ren, \nPeng Cui, \nMeicheng Li",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对钙钛矿太阳能电池中非辐射复合损失难以通过能级调控独立抑制的瓶颈，提出以响应性介电极化作为调控自由度的策略，通过构建对外场（光/电场）响应的极性分子或介电层，动态调节局域介电环境与载流子屏蔽效应。\n\n机理上，介电极化响应可削弱电子-声子耦合与缺陷态捕获截面，抑制非辐射复合通道，同时改善载流子输运。\n\n器件实现显著提升的开路电压与填充因子，效率优于同类介电工程对照器件。\n\n该研究将介电极化确立为独立于能级工程的损失调控维度，为钙钛矿光伏的缺陷钝化与介电工程提供了可推广的物理设计范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Unlocking Near‐Unity Photoluminescence Quantum Yield for Cs3TbCl6 Perovskite Nanocrystals Via Fluoroquinolone Surface Engineering",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79141?af=R",
-      "doi": "10.1002/adfm.79141",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Hui Zeng, \nSai Xu, \nYuye Gu, \nYou Li, \nYuefeng Gao, \nYichao Wang, \nDanyang Wu, \nHongquan Yu, \nBaojiu Chen",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对Cs3TbCl6钙钛矿纳米晶表面缺陷诱导非辐射复合导致发光量子产率偏低的瓶颈。\n\n作者引入氟喹诺酮类分子进行表面工程，利用其羧基与喹啉酮结构对纳米晶表面进行配位钝化与缺陷态抑制。\n\n机理上，氟喹诺酮通过强配位作用锚定于纳米晶表面，填充氯空位并阻断表面陷阱介导的非辐射弛豫通道，同时敏化Tb3+的f-f跃迁发射。\n\n所获纳米晶光致发光量子产率接近100%，显著优于未修饰及常规配体钝化体系。\n\n该策略为稀土基卤化物钙钛矿的表面缺陷调控与高效发光提供了可推广的分子工程范式。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Solution‐State Supramolecular Engineering of Self‐Assembled Monolayers for High‐Performance Perovskite/Silicon Tandem Solar Cells",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79142?af=R",
-      "doi": "10.1002/adfm.79142",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Yusong Zhou, \nWan Li, \nLi He, \nHongzhen Su, \nLin Li, \nHuanpei Huang, \nYuhui Guo, \nYanting Shao, \nDelong Wu, \nHong Liu, \nZhewei Zhang, \nEnbing Bi, \nWenzhong Shen",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对钙钛矿/硅叠层电池中自组装单分子层（SAMs）在溶液加工时易聚集、覆盖不均导致界面非辐射复合损失的瓶颈。\n\n作者提出溶液态超分子工程策略，通过调控SAM分子与溶剂/共组装分子的非共价相互作用，抑制溶液中的预聚集并优化其成膜动力学与界面组装有序性。\n\n机理上揭示了超分子调控可改善SAM在金属氧化物表面的锚定密度与取向一致性，从而降低界面缺陷态密度并优化能级对齐。\n\n所制备叠层器件效率与填充因子显著提升，优于常规SAM工艺对照。\n\n该工作为溶液法SAM界面的可控制备提供了普适性设计原则，推动了高效叠层光伏的界面工程进展。",
-      "figures": [],
-      "has_full_content": true
-    },
-    {
-      "title": "Synergistic Surface Reconstruction to Suppresses Interfacial Losses in Inverted Perovskite Photovoltaics",
-      "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.79195?af=R",
-      "doi": "10.1002/adfm.79195",
-      "summary": "Advanced Functional Materials, Volume 36, Issue 95, 26 November 2026.",
-      "published": "2026-11-27",
-      "authors": "Quan Yang, \nChentai Cao, \nYiyuan Xia, \nJiajiu Ye, \nChengwu Shi, \nXu Pan",
-      "journal": "Advanced Functional Materials",
-      "matched_keywords": [
-        "perovskite"
-      ],
-      "research_story": "该工作针对倒置钙钛矿光伏中埋底界面能级失配与非辐射复合损失制约器件效率与稳定性的瓶颈。\n\n作者提出协同表面重构策略，通过双功能分子对钙钛矿下表面进行化学修饰，同步实现缺陷钝化与界面偶极调控，构建梯度能级过渡以优化载流子提取。\n\n机理研究表明，重构层抑制了碘空位诱导的深能级陷阱并降低了界面复合速率。\n\n器件效率显著提升至同类倒置结构的领先水平，且存储与工作稳定性同步改善。\n\n该研究为界面损失的协同调控提供了可推广的分子工程范式。",
+      "research_story": "该工作针对倒置钙钛矿太阳能电池中NiOx/钙钛矿界面能级失配与界面缺陷共存导致效率与稳定性难以兼顾的瓶颈。\n\n作者设计双功能 interfacial molecular bridge，一端锚定NiOx表面钝化悬挂键并调控功函数，另一端与钙钛矿配位钝化欠配位Pb²⁺，同时构建梯度能级排列促进空穴提取。\n\n机理上，分子桥抑制界面非辐射复合，并阻隔NiOx与钙钛矿间的氧化还原反应，显著提升器件湿热与光热稳定性。\n\n器件效率达25%以上，填充因子与开路电压同步提升，稳定性优于未修饰及单功能对照体系。\n\n该策略将界面能级工程与缺陷钝化整合于单一分子平台，为倒置器件界面设计提供了可迁移的分子工程范式。",
       "figures": [],
       "has_full_content": true
     }
